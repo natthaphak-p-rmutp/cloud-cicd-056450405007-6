@@ -1,0 +1,6 @@
+/*
+  Content-Security-Policy: default-src 'none'; script-src 'sha256-VxePSl5O54j0tc2OKi2SN5EcU2cQOh7QcZPkpQJ1mGw='; style-src 'sha256-JMHZAkBAgKxRGzYpk0wwQVjKE6ebBdMO8Xcn4b7gqEI='; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: no-referrer
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
